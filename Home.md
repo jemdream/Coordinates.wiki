@@ -1,4 +1,4 @@
-# Welcome to the coords-desktop wiki
+# Welcome to the Coordinates wiki
 
 Here will be presented wiki page for our thesis, which will be named shortly.
 Stay tuned, for there is much to turn up.
