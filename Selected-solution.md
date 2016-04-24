@@ -1,0 +1,1 @@
+Here will be described a solution, which we selected.

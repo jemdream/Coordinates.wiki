@@ -1,0 +1,23 @@
+- **[[Home|Home]]**
+- [[Thesis|Thesis]]
+    - [[Introduction|Introduction]]
+    - [[Overview|Overview]]
+          - **[[IEEE|IEEE]]**
+    - [[Architecture|Architecture]]
+          - [[Proposed solutions|Proposed solutions]]              
+          - [[Selected solution|Selected solution]]
+    - [[System elements|System elements]]
+          - **[[Desktop|Desktop]]**
+              - **[[UI & UX|UI & UX]]**
+              - **[[Wireframes|Wireframes]]**
+              - **[[Useful Resources|Useful Resources]]**
+          - **[[Electronics|Electronics]]**
+    - [[External devices|External devices]]
+          - **[[CMM|CMM]]**
+          - **[[Sensors|Sensors]]**
+          - [[PC|PC]]
+          - **[[Microcontroller|Microcontroller]]**
+- [[Summary|Summary]]
+     - [[Approached problems|Approached problems]]
+     - [[Capability of extending the project|Capability of extending the project]]
+     - [[Final conclusion|Final conclusion]]

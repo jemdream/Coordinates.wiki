@@ -1,0 +1,9 @@
+# Platform
+
+##### UWP
+
+https://github.com/Windows-XAML/Template10/wiki
+
+http://stackoverflow.com/questions/35231721/uwp-template-10-create-a-dynamic-hamburgermenu
+
+![](http://i.stack.imgur.com/3NxfR.gif)

@@ -1,0 +1,1 @@
+Propositions of how this project can be used and how to improve it.
