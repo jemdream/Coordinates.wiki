@@ -8,6 +8,7 @@
           - [[Selected solution|Selected solution]]
     - [[System elements|System elements]]
           - **[[Desktop|Desktop]]**
+              - **[[Architecture|]]**
               - **[[UI & UX|UI & UX]]**
               - **[[Wireframes|Wireframes]]**
               - **[[Useful Resources|Useful Resources]]**
