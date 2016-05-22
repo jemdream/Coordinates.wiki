@@ -19,7 +19,7 @@
           - [[PC|PC]]
           - **[[Microcontroller|Microcontroller]]**
 - [[Summary|Summary]]
-     - [[Shopping list|Shopping list]]
+     - **[[Shopping list|Shopping list]]**
      - [[Approached problems|Approached problems]]
      - [[Capability of extending the project|Capability of extending the project]]
      - [[Final conclusion|Final conclusion]]
