@@ -10,4 +10,5 @@ http://allegro.pl/a-173-zasilacz-symetryczny-stabilizowany-15v-10w-i6172450114.h
 
 ### Microcontroller:
 
+NUCLEO has no USB !!!!!
 http://botland.com.pl/stm32-nucleo/4905-stm32-nucleo-f446re-stm32f446re-arm-cortex-m4.html
