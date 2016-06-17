@@ -14,6 +14,8 @@ https://github.com/Windows-XAML/Template10
 
 https://github.com/Microsoft/Windows-universal-samples
 
+# https://visualstudiogallery.msdn.microsoft.com/81c33294-eee9-4683-9cee-a5714cfebf34
+
 ## Useful tools
 
 WANTED: https://www.syncfusion.com/products/uwp
