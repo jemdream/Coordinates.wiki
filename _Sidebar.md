@@ -6,6 +6,7 @@
     - [[Architecture|Architecture]]
           - [[Proposed solutions|Proposed solutions]]              
           - [[Selected solution|Selected solution]]
+    - **[[System requirements|System requirements]]**
     - [[System elements|System elements]]
           - **[[Desktop|Desktop]]**
               - **[[Architecture|ArchitectureDesktop]]**
