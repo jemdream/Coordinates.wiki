@@ -4,18 +4,18 @@
 
 Aplikacja powinna być: stabilna, działać szybko i informować użytkownika w przypadku popełnienia błędu (a zarazem ograniczyć możliwość popełnienia błędu)
 
-UI powinno być proste, intuicyjne, zrozumiałe dla nowych użytkowników
+As a user, I want UI to be simple, intuitive and comprehensible, so that even new users can use it without reading too much.
 
-użytkownik powinien mieć stały podgląd obecnego położenia głowicy pomiarowej
+As a user, I want to have constant view of actual position of the sensor, so that I can verify the measurement process and be aware of changes.
 
-użytkownik powinien mieć możliwość podglądu wizualizacji w dowolnym momencie pomiaru
+As a user, I want to have access to visualisation at any time during the measurement, so that I can check how does it look like on a chart.
 
-użytkownik powinien mieć możliwość wybrania konkretnych, interesujących go, pomiarów z puli
+As a user, I want to be able to pick certain, specific measurements from those collected automatically, so that I can reduce chance of getting inaccurate result.
 
-użytkownik powinien mieć możliwość edytowania wybranych pomiarów – usuwania i dodawania nowych (z puli automatycznie zebranych)
+As a user I want to be able to edit picked coordinates, so that I can delete and add measurements (from picked measurements grid) I want.
 
-użytkownik powinien mieć możliwość zapisania pomiarów np. do pliku
+As a user I want to have permission to save my measurements for example into a file, so that I'm able to read and analyze them later.
 
-użytkownik powinien mieć możliwość kalibracji urządzenia i wybrania początku układu wg którego chce wykonać badanie
+As a user I want to have ability to calibrate the machine and pick up the origin of the coordinate system, so that I can freely choose a starting point of my measurement.
 
-użytkownik powinien mieć możliwość wybrania różnych trybów pomiarów metrologicznych
+As a user I want to have ability to choose various measurement types, so that I can measure roundness as well as flatness of an object.
