@@ -4,7 +4,7 @@
 
 Aplikacja powinna być: stabilna, działać szybko i informować użytkownika w przypadku popełnienia błędu (a zarazem ograniczyć możliwość popełnienia błędu)
 
-##### Functional - UI focused
+#### Functional - UI focused
 As a user, I want UI to be simple, intuitive and comprehensible, so that even new users can use it without reading too much.
 
 #### Functional - Metrology focused
