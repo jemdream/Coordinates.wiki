@@ -1,6 +1,6 @@
 # Requirements 
 
-
+As a xxxxxxxxx, I want to xxxxxxxxx, so that xxxxxxxxx.
 
 Aplikacja powinna być: stabilna, działać szybko i informować użytkownika w przypadku popełnienia błędu (a zarazem ograniczyć możliwość popełnienia błędu)
 
@@ -14,14 +14,15 @@ As a user, I want to have access to visualisation at any time during the measure
 ### Functional - Data
 As a user, I want to be able to pick certain, specific measurements from those collected automatically, so that I can reduce chance of getting inaccurate result.
 
-As a user I want to be able to edit picked coordinates, so that I can delete and add measurements (from picked measurements grid) I want.
+As a user, I want to be able to edit picked coordinates, so that I can delete and add measurements (from picked measurements grid) I want.
 
 ### Functional - Saving
-As a user I want to have permission to save my measurements for example into a file, so that I'm able to read and analyze them later.
+As a user, I want to have permission to save my measurements for example into a file, so that I'm able to read and analyze them later.
 
 ### Functional - Choice
-As a user I want to have ability to calibrate the machine and pick up the origin of the coordinate system, so that I can freely choose a starting point of my measurement.
+As a user, I want to have ability to calibrate the machine and pick up the origin of the coordinate system, so that I can freely choose a starting point of my measurement.
 
-As a user I want to have ability to choose various measurement types, so that I can measure roundness as well as flatness of an object.
+As a user, I want to have ability to choose various measurement types, so that I can measure roundness as well as flatness of an object.
 
 ### Functional - Peripherals
+As a user, I want to connect STM device, so that it provides me measurement data.
