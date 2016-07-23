@@ -19,11 +19,12 @@ Nice code generator - have to investigate how dynamic it is, and what sample pro
 Just to mention
 
 ##Selected Platform
-Two major platforms as a core: 
+Major platforms as a core: 
 
 * [STM32 F411 Discovery](http://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-eval-tools/stm32-mcu-eval-tools/stm32-mcu-discovery-kits/32f411ediscovery.html)
 
 * [STM32CubeMX](http://www.st.com/content/st_com/en/products/embedded-software/mcus-embedded-software/stm32-embedded-software/stm32cube-embedded-software/stm32cubef4.html) 
 
+* [System Workbench for STM32](http://www.openstm32.org/System+Workbench+for+STM32) 
 
-@ trello task
+    * [How to integrate CubeMX with Workbench](http://www.openstm32.org/Importing+a+STCubeMX+generated+project) 
