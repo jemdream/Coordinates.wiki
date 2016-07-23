@@ -11,6 +11,7 @@
           - **[[Desktop|Desktop]]**
               - **[[Architecture|ArchitectureDesktop]]**
               - **[[UI & UX|UI & UX]]**
+                  - **[[Connection Bar|Connection Bar]]**
               - **[[Wireframes|Wireframes]]**
               - **[[Useful Resources|Useful Resources]]**
           - **[[Electronics|Electronics]]**
