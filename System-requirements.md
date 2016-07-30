@@ -9,7 +9,7 @@ As a user, I want UI to be simple, intuitive and comprehensible, so that even ne
 
 As a user, I want to have constant view of actual position of the sensor, so that I can verify the measurement process and be aware of changes.
 
-As a user, I want to have access to visualisation at any time during the measurement, so that I can check how does it look like on a chart.
+As a user, I want to have access to visualisation at any time during the measurement, so that I can check how it looks like on a chart.
 
 ### Functional - Data
 As a user, I want to be able to pick certain, specific measurements from those collected automatically, so that I can reduce chance of getting inaccurate result.
