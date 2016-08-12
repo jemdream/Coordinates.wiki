@@ -1,5 +1,5 @@
 - **[[Home|Home]]**
-- [[Thesis|Thesis]]
+- **[[Thesis|Thesis]]**
     - [[Introduction|Introduction]]
     - [[Overview|Overview]]
           - **[[IEEE|IEEE]]**
