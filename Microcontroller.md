@@ -28,3 +28,4 @@ Major platforms as a core:
 * [System Workbench for STM32](http://www.openstm32.org/System+Workbench+for+STM32) 
 
     * [How to integrate CubeMX with Workbench](http://www.openstm32.org/Importing+a+STCubeMX+generated+project) 
+    * [How to fix issue with SysTick_IRQn](http://www.openstm32.org/forumthread2536#tiki-top) 
