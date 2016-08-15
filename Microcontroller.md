@@ -29,3 +29,5 @@ Major platforms as a core:
 
     * [How to integrate CubeMX with Workbench](http://www.openstm32.org/Importing+a+STCubeMX+generated+project) 
     * [How to fix issue with SysTick_IRQn](http://www.openstm32.org/forumthread2536#tiki-top) 
+
+https://docs.google.com/spreadsheets/d/1OVuCX6D4Fw-ekLwzEMM-Uq4wt6H18dGQ277LjR4DRnA/edit#gid=0
