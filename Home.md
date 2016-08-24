@@ -1,9 +1,8 @@
 # Welcome to the Coordinates wiki
 
-Here will be presented wiki page for our thesis, which will be named shortly.
-Stay tuned, for there is much to turn up.
-
+In this Wiki page elements of data acquisition and visualization system for coordinates measuring machine are described. For more description of particular part of system, please find its corresponding name in the table of contents on your left.
 
 **Main resource**
 
+Trello is used to organize work of the authors and their tasks are linked with Git.
 https://trello.com/b/bKeV0bM7/coords
