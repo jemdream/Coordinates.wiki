@@ -2,7 +2,6 @@
 - **[[Thesis|Thesis]]**
     - [[Introduction|Introduction]]
     - [[Overview|Overview]]
-          - **[[IEEE|IEEE]]**
     - [[Architecture|Architecture]]
           - [[Proposed solutions|Proposed solutions]]              
           - [[Selected solution|Selected solution]]
