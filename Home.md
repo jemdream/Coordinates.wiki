@@ -1,6 +1,6 @@
 # Welcome to the Coordinates wiki
 
-# Sketchbook for thesis author
+# Sketchbook for Thesis' authors
 
 # Not meant to be taken serious, nor as a reliable source.
 
