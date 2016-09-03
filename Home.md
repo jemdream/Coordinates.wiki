@@ -1,6 +1,11 @@
 # Welcome to the Coordinates wiki
 
-On this Wiki, elements of data acquisition and visualization system for coordinates measuring machine are described. For more description of particular part of system, please find its corresponding name in the table of contents on your left.
+# Sketchbook for thesis author
+
+# Not meant to be taken serious, nor as a reliable source.
+
+
+On this Wiki, elements of data acquisition and visualization system for coordinates measuring machine are described. For more description of particular part of system, please find its corresponding name in the table of contents on your right.
 
 **Main resource**
 
