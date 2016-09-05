@@ -9,7 +9,7 @@
     - **[[System requirements|System requirements]]**
     - [[System elements|System elements]]
           - **[[Desktop|Desktop]]**
-              - **[[Architecture|Desktop Architecture]]**
+              - **[[Desktop Architecture|Desktop Architecture]]**
               - **[[UI & UX|UI & UX]]**
                   - **[[Connection Bar|Connection Bar]]**
               - **[[Wireframes|Wireframes]]**
