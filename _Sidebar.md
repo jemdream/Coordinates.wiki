@@ -20,6 +20,7 @@
           - **[[Sensors|Sensors]]**
           - [[PC|PC]]
           - **[[Microcontroller|Microcontroller]]**
+              - **[[Architecture|Architecture]]** 
 - [[Summary|Summary]]
      - **[[Shopping list|Shopping list]]**
      - [[Approached problems|Approached problems]]
