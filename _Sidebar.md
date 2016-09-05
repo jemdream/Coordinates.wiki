@@ -9,7 +9,7 @@
     - **[[System requirements|System requirements]]**
     - [[System elements|System elements]]
           - **[[Desktop|Desktop]]**
-              - **[[Architecture|ArchitectureDesktop]]**
+              - **[[Desktop Architecture|Desktop Architecture]]**
               - **[[UI & UX|UI & UX]]**
                   - **[[Connection Bar|Connection Bar]]**
               - **[[Wireframes|Wireframes]]**
@@ -20,7 +20,7 @@
           - **[[Sensors|Sensors]]**
           - [[PC|PC]]
           - **[[Microcontroller|Microcontroller]]**
-              - **[[Architecture|Architecture]]** 
+              - **[[MCU Architecture|MCU Architecture]]** 
 - [[Summary|Summary]]
      - **[[Shopping list|Shopping list]]**
      - [[Approached problems|Approached problems]]
