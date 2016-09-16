@@ -31,3 +31,8 @@ http://www.next.gr/converters/sine-to-square-wave/
 ## Converted signal
 
 @ trello task
+
+## Rozwiązania
+
+1. cala elektronika razem w pudelku za maszyna
+2. uklady sin-to-square w obudowie enkodera, uc tam gdzie w poprzedniej koncepcji
