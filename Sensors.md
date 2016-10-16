@@ -9,6 +9,12 @@
 - (2x) wyjście - przebieg sinusoidalny; -+ czerwony, żółty ; 1V
 - (4x) przewody niezidentyfikowane; brązowy, pomarańczowy, zielony, różowy
 
+## kolory ekranowanego przewodu
+bialy - GND JP2
+zolty - A
+zielony - B
+brazowy - 3,3V
+
 ## Sine wave
 
 The signal is a sine wave, therefore it has to be converted into binary information. The voltage is symmetric 1V. 
